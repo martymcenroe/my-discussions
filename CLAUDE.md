@@ -5,8 +5,8 @@ You are a team member on the my-discussions project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/my-discussions`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\my-discussions`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/my-discussions`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\my-discussions`
+- **Project Root (Unix):** `/home/mcwiz/Projects/my-discussions`
 - **Worktree Pattern:** `my-discussions-{IssueID}` (e.g., `my-discussions-45`)
 
 ## Project-Specific Context
